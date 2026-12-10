@@ -1,0 +1,16 @@
+hap	unit	anchor	side	raw_orient	action	source	lines	note
+1	h1tg000062l_75000_75999	h1tg000062l_76000_416999	before	+	reorder	h1_2A_5p_h1tg000062l_75000_75999	2	2A 5' head reorder, contiguous with core 62l_76000
+1	h1tg000062l_1_74999	h1tg000062l_75000_75999	before	+	reorder	h1_2A_5p_h1tg000062l_1_74999	3	telomere-capped 62l head at 2A 5' terminus, + orientation
+1	h1tg000107l_75000_75999	h1tg000107l_75999_2536450	before	+	relocate	h1_2A_5p_h1tg000107l_75000_75999	3	2B 5' terminus, contiguous with 107l raw 76000-
+1	h1tg000107l_1_74999	h1tg000107l_75000_75999	before	+	relocate	h1_2A_5p_h1tg000107l_1_74999	3	telomere-capped 107l head at 2B 5' terminus
+1	h1tg000028l_8792000_8794999	h1tg000028l_8794999_16497625	before	+	relocate	h1_2A_5p_h1tg000028l_8792000_8794999	2	back inside 28l on 2A (~28.1 Mb), contiguous with raw 8795000-
+1	h1tg000030l_1_74999	h1tg000030l_82999_8546363	before	+	relocate	h1_10B_5p_h1tg000030l_1_74999	2	6B 5' terminus before 30l raw 83000- (30l 75000-82999 detached, 1 line)
+1	h1tg000070l_4752000_4752999	h1tg000070l_1_4751999	after	+	relocate	h1_10B_5p_h1tg000070l_4752000_4752999	2	inside 70l on 10B (~16.5 Mb)
+1	h1tg000070l_7825000_7825999	h1tg000070l_4753000_7824999	after	+	reorder	h1_10B_3p_h1tg000070l_7825000_7825999	2	inside 70l on 10B (~19.59 Mb)
+1	h1tg000070l_8243999_8326997	h1tg000070l_7826000_8240999	after	+	relocate	h1_10B_5p_h1tg000070l_8243999_8326997	2	10B 3' terminus (19.6-kb telomere); 70l 8241000-8243999 detached (1 line)
+1	h1tg000053l_591000_591999	h1tg000053l_1_590999	before	-	relocate	h1_10B_3p_h1tg000053l_591000_591999	2	next to 53l_1_590999 (- orientation, 10B ~11.18 Mb)
+1	h1tg000053l_591999_724123	h1tg000053l_591000_591999	before	-	relocate	h1_10B_3p_h1tg000053l_591999_724123	3	53l tail next to 53l_1_590999 (- orientation)
+2	h2tg000029l_75000_82999	h2tg000029l_82999_8476995	before	+	relocate	h2_6A_5p_h2tg000029l_75000_82999	2	before 29l raw 83000- on 6B (6B 0-71.6 kb h2tg000113l stays distal)
+2	h2tg000029l_1_74999	h2tg000029l_75000_82999	before	+	relocate	h2_6A_5p_h2tg000029l_1_74999	3	telomere-capped 29l head
+2	h2tg000065l_7805000_7805999	h2tg000065l_4738000_7804999	after	+	relocate	h2_10B_5p_h2tg000065l_7805000_7805999	2	10B 3' terminus after 19,921,533
+2	h2tg000065l_7806000_8247999	h2tg000065l_7805000_7805999	after	+	relocate	DEVIATION:end_placement_README_row13	2	443-kb 65l block (classed core, not a final_actions row): continuity + 9 unique HiFi SA reads (README row 13); coordinator decision 2026-10-04

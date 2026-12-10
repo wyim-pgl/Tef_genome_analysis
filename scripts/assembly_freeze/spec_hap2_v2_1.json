@@ -1,0 +1,4 @@
+{"Teff2H6B": {"segments": [[71658, 566989], [21328, 56063], [566990, null]],
+              "removed": [{"start": 1, "end": 21327, "class": "redundant", "copy_of": [545663, 566989]},
+                          {"start": 56064, "end": 71557, "class": "redundant", "copy_of": [566990, 582483]},
+                          {"start": 71558, "end": 71657, "class": "gap"}]}}

@@ -1,0 +1,5 @@
+[
+ {"id": "h1_3A_368l_147l_430l_314l", "pieces": [["Teff1H3A", 14616131, 14761316]],
+  "zone": ["Teff1H3A", 14616131, 14761316], "flanks": [["Teff1H3A", 13616131, 14616130], ["Teff1H3A", 14761317, 15761316]],
+  "proposed": ["Teff1H1A", 21000001, 22000000], "continuity": "4 whole contigs"}
+]
